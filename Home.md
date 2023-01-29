@@ -12,9 +12,5 @@ GeoPicSorter uses the following tools to do the sorting job:
 * [org.json](https://mvnrepository.com/artifact/org.json/json): the output Geoapify generates when making a request is a [JSON](https://www.json.org/json-en.html) string, however, it must be treated as JSON and not as any regular string, org.json is used by GeoPicSorter to selectively extract information from that output.
 * [Apache Commons IO](https://search.maven.org/artifact/commons-io/commons-io/2.11.0/jar): it's used to handle file operations and ensure their properties are kept, such as modification date.
 * [Zip4j](https://github.com/srikanth-lingala/zip4j): it's used when the user wants to package the unsorted pictures into a ZIP file, should they want to undo changes done by GeoPicSorter.
-
-## Usage
-
-For usage, refer to the README in the repository's home.
 * [Apache Commons IO](https://search.maven.org/artifact/commons-io/commons-io/2.11.0/jar): it's used to handle file operations and ensure their properties are kept, such as modification date.
 * [Zip4j](https://github.com/srikanth-lingala/zip4j): it's used when the user wants to package the unsorted pictures into a ZIP file, should they want to undo changes done by GeoPicSorter.
