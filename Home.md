@@ -1,8 +1,10 @@
-# About GeoPicSorter
+# ❔ About GeoPicSorter
+
+> [Home page](https://af-a1997.github.io/pages/programs/GeoPicSorter/)
 
 GeoPicSorter is a free and open source tool written in Java for desktop systems that assists you with picture organization within folders, based on groups of geolocations generated from the GPS data embedded in pictures, such as streets, cities, etc.
 
-## Dependencies
+## ⚙️ Dependencies
 
 GeoPicSorter uses the following tools to do the sorting job:
 * [Metadata-extractor](https://github.com/drewnoakes/metadata-extractor): required to get the latitude and longitude from the pictures, if they have it.
@@ -13,6 +15,6 @@ GeoPicSorter uses the following tools to do the sorting job:
 * [Apache Commons IO](https://search.maven.org/artifact/commons-io/commons-io/2.11.0/jar): it's used to handle file operations and ensure their properties are kept, such as modification date.
 * [Zip4j](https://github.com/srikanth-lingala/zip4j): it's used when the user wants to package the unsorted pictures into a ZIP file, should they want to undo changes done by GeoPicSorter.
 
-# Usage
+# ℹ️  How to use?
 
-For instructions on how to set up and use GeoPicSorter, please check out the README in the repository's home page.
+For instructions on how to set up and use GeoPicSorter, you may refer to the detailed instructions [here](https://af-a1997.github.io/pages/programs/GeoPicSorter/usage), you can also read about how it works [here](https://af-a1997.github.io/pages/programs/GeoPicSorter/how_it_works).
